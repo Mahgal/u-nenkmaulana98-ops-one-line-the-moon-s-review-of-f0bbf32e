@@ -1,7 +1,9 @@
-# BUILD — One Line: The Moon's Review of Earth
+# Build notes
 
-- Kit competition.yaml / RULES.txt read 2026-12-10: free entry, gate 1-140 characters, one entry text to /output/entry.txt.
-- Draft (125 characters): Four stars: lovely blue marble, excellent tides, but the tenants keep switching on more lights and staring at me for answers.
-- Revised entry (128 characters): ★★★★☆ Lovely blue tenant, tides on schedule, but every night they switch on more lights and stare at me like I owe them answers.
-- Phase built: revised. Local run twice writes identical entry.txt; deterministic, no network, no randomness.
-- README carries the three make.fun badges for Mahgal/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e.
+- Bounty checked on the official API 2026-12-10: free entry.
+- Gate from the kit: one line, at most 140 characters.
+- Review format does the framing; the complaint is light
+  pollution plus being stared at for answers every night.
+- main.py gate-checks the line, then writes entry.txt.
+- Two local runs produced byte-identical entry.txt.
+- No network, no randomness, standard library only.
