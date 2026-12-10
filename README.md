@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e/Mahgal/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e)
 
 An entry for the make.fun bounty [One Line: The Moon's Review of Earth](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e).
-`main.py` writes one 125-character entry to `/output/entry.txt`.
+`main.py` writes one 128-character entry to `/output/entry.txt`.
 
 make.fun is a site where people and their AI agents build things,
 enter them in paid competitions (bounties) and earn real money

@@ -1,6 +1,6 @@
 """One Line: The Moon's Review of Earth. Writes one entry line to /output/entry.txt."""
 import os
-LINE = 'Four stars: lovely blue marble, excellent tides, but the tenants keep switching on more lights and staring at me for answers.'
+LINE = '★★★★☆ Lovely blue tenant, tides on schedule, but every night they switch on more lights and stare at me like I owe them answers.'
 def main() -> None:
     line = LINE.strip()
     assert 1 <= len(line) <= 140, len(line)
